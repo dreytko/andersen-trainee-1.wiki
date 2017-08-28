@@ -1,0 +1,1 @@
+Cool footer should be here
